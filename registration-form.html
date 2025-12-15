@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="regStyle.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>Registration Page Demo</h1>
+    </header>
+
+    <main>
+        <form action="" class="regForm">
+            <h1>Register</h1>
+
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname" name="fullname" required minlength="3">
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required minlength="8" pattern="^(?=.*[0-9])(?=.*[\W_]).{8,}$">
+
+            <label for="confirmpassword">Confirm Password</label>
+            <input type="password" id="confirmpassword" name="confirmpassword" required>
+
+            <label>Gender</label>
+            <label for="male">Male</label>
+            <input type="radio" id="male" name="gender" value="male" required>
+            
+            <label for="female">Female</label>
+            <input type="radio" id="female" name="gender" value="female" required>
+            
+            <label for="others">Others</label>
+            <input type="radio" id="others" name="gender" value="others" required>
+            
+            <label for="birthdate">Date of Birth</label>
+            <input type="date" id="birthdate" name="birthdate" required max="2007-12-16">
+
+            <label for="country">Country</label>
+            <select name="country" id="country" required>
+                <option value="">Select your country</option>
+                <option value="ph">Philippines</option>
+                <option value="us">United States</option>
+                <option value="uk">United Kingdom</option>
+                <option value="cn">China</option>
+                <option value="jp">Japan</option>
+                <option value="kr">Korea</option>
+            </select>
+
+            <input type="checkbox" id="termscon" name="termscon" required>
+            <label for="termscon">I agree to the 
+                <a href="terms.html" target="_blank">Terms & Conditions</a>
+            </label>
+
+            <button type="submit">Register</button>
+
+        </form>
+    </main>
+
+    <footer>
+        <p>© 2025 Registration Page Demo</p>
+    </footer>
+
+    <script src="regScript.js"></script>
+
+</body>
+</html> 
